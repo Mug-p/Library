@@ -64,6 +64,7 @@ CMakeFiles/library_sys.dir/src/data.c.o: /home/muggle/Library/src/data.c \
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
 
 CMakeFiles/library_sys.dir/src/logic.c.o: /home/muggle/Library/src/logic.c \
@@ -131,6 +132,7 @@ CMakeFiles/library_sys.dir/src/logic.c.o: /home/muggle/Library/src/logic.c \
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
 
 CMakeFiles/library_sys.dir/src/main.c.o: /home/muggle/Library/src/main.c \
@@ -196,6 +198,7 @@ CMakeFiles/library_sys.dir/src/main.c.o: /home/muggle/Library/src/main.c \
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
 
 CMakeFiles/library_sys.dir/src/store.c.o: /home/muggle/Library/src/store.c \
@@ -262,6 +265,7 @@ CMakeFiles/library_sys.dir/src/store.c.o: /home/muggle/Library/src/store.c \
   /usr/include/x86_64-linux-gnu/sys/select.h \
   /usr/include/x86_64-linux-gnu/sys/types.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h
 
 
@@ -276,6 +280,8 @@ CMakeFiles/library_sys.dir/src/store.c.o: /home/muggle/Library/src/store.c \
 /home/muggle/Library/src/logic.c:
 
 /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h:
 
 /usr/include/x86_64-linux-gnu/sys/types.h:
 

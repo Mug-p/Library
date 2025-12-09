@@ -13,7 +13,7 @@ void print_menu() {
     printf("4. 🔍 搜索图书 (书名/作者)\n");
     printf("5. 📊 排序统计 (热度/库存)\n");
     printf("6. 📤 导出数据 (CSV)\n");
-    printf("7. 🗑️ 删除图书\n");  
+    printf("7. 🗑️  删除图书\n");  
     printf("0. 🚪 退出系统\n");
     printf("==============================\n");
     printf("请选择操作: ");
